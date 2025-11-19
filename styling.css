@@ -1,0 +1,30 @@
+body {
+    background-color: bisque;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    font-size: 20px;
+    color: rebeccapurple;
+}
+
+.text {
+    color: black;
+}
+
+h2 {
+    font-size: 15px;
+    color: red;
+}
+
+input {
+    border: solid 1px white;
+}
+
+button {
+    color: blue;
+}
+
+p {
+    font-size: 10px;
+}
